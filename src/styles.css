@@ -1,0 +1,53 @@
+:root {
+  font-family: system-ui, -apple-system, 'PingFang SC', sans-serif;
+  font-size: 20px;
+}
+body {
+  margin: 0;
+  padding: 1.5rem;
+  background: #f8fafc;
+  color: #0f172a;
+}
+button {
+  font-size: 1rem;
+  padding: 0.6rem 1rem;
+  margin: 0.3rem 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+}
+.home ul {
+  list-style: none;
+  padding: 0;
+}
+.streak {
+  font-size: 1.1rem;
+}
+.practice .target {
+  font-size: 2.5rem;
+  letter-spacing: 0.15em;
+  margin: 1.5rem 0;
+}
+.ch.correct {
+  color: #16a34a;
+}
+.ch.incorrect {
+  color: #dc2626;
+  text-decoration: underline;
+}
+.ch.pending {
+  color: #94a3b8;
+}
+.typing-input {
+  font-size: 1.6rem;
+  padding: 0.6rem;
+  width: 100%;
+  max-width: 480px;
+  box-sizing: border-box;
+  border: 2px solid #2563eb;
+  border-radius: 10px;
+}
+.hint {
+  color: #475569;
+}
