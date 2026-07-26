@@ -1,0 +1,27 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <!-- App icon: keyboard glyph on brand blue. Pure shapes (no font dependency)
+       so it renders identically everywhere. iOS masks corners itself, so the
+       background is a full square. Source of truth for public/*.png icons. -->
+  <rect width="180" height="180" fill="#2563eb"/>
+  <!-- keyboard body -->
+  <rect x="26" y="56" width="128" height="68" rx="13" fill="#ffffff"/>
+  <!-- key rows -->
+  <g fill="#2563eb">
+    <!-- row 1 -->
+    <rect x="39" y="67" width="12" height="11" rx="2.5"/>
+    <rect x="57" y="67" width="12" height="11" rx="2.5"/>
+    <rect x="75" y="67" width="12" height="11" rx="2.5"/>
+    <rect x="93" y="67" width="12" height="11" rx="2.5"/>
+    <rect x="111" y="67" width="12" height="11" rx="2.5"/>
+    <rect x="129" y="67" width="12" height="11" rx="2.5"/>
+    <!-- row 2 -->
+    <rect x="39" y="84" width="12" height="11" rx="2.5"/>
+    <rect x="57" y="84" width="12" height="11" rx="2.5"/>
+    <rect x="75" y="84" width="12" height="11" rx="2.5"/>
+    <rect x="93" y="84" width="12" height="11" rx="2.5"/>
+    <rect x="111" y="84" width="12" height="11" rx="2.5"/>
+    <rect x="129" y="84" width="12" height="11" rx="2.5"/>
+    <!-- spacebar -->
+    <rect x="57" y="101" width="66" height="11" rx="3"/>
+  </g>
+</svg>
