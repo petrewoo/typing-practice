@@ -16,5 +16,6 @@ export function evaluateTyping(target: string, typed: string): TypingResult {
   const isComplete =
     typedChars.length === targetChars.length &&
     statuses.every((s) => s === 'correct');
-  return { statuses, cursor: typedChars.length, isComplete };
+  const cursor = Math.min(typedChars.length, targetChars.length);
+  return { statuses, cursor, isComplete };
 }

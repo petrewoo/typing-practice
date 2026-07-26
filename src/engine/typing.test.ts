@@ -20,4 +20,16 @@ describe('evaluateTyping', () => {
     expect(r.isComplete).toBe(true);
     expect(r.cursor).toBe(4);
   });
+
+  it('clamps the cursor when overtyped beyond the target', () => {
+    const r = evaluateTyping('as', 'asdf');
+    expect(r.cursor).toBe(2);
+    expect(r.cursor).toBeLessThanOrEqual(r.statuses.length);
+    expect(r.isComplete).toBe(false);
+  });
+
+  it('handles empty input and empty target', () => {
+    expect(evaluateTyping('', '')).toEqual({ statuses: [], cursor: 0, isComplete: true });
+    expect(evaluateTyping('as', '').cursor).toBe(0);
+  });
 });
