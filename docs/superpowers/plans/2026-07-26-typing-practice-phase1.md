@@ -15,7 +15,7 @@
 
 ## Global Constraints
 
-- **Node:** 18+ (Vite 5 requirement).
+- **Node:** 20+ (the `npm create vite` scaffold pulled Vite 8 / Vitest 4, which require Node ≥20; the dev machine runs Node 26). Superseded the original "18+" assumption after Task 1 scaffolding.
 - **Deploy base path:** GitHub Pages project site — Vite `base` MUST be `'/typing-practice/'`. All in-page asset refs use relative paths (no leading `/`).
 - **No data leaves the device in Phase 1.** No network calls, no analytics, no accounts.
 - **Target device:** iPad Safari + external physical keyboard (primary); desktop browser (secondary). Never iPhone.
